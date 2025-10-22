@@ -1,0 +1,27 @@
+{
+  "groups": [
+    {
+      "name": "gemini.api",
+      "type": "com.email.writer.config.GeminiProperties",
+      "sourceType": "com.email.writer.config.GeminiProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "gemini.api.key",
+      "type": "java.lang.String",
+      "description": "The Gemini API key",
+      "sourceType": "com.email.writer.config.GeminiProperties"
+    },
+    {
+      "name": "gemini.api.url",
+      "type": "java.lang.String",
+      "description": "The Gemini API URL",
+      "sourceType": "com.email.writer.config.GeminiProperties"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}
